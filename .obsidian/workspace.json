@@ -4,38 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "28e87a2046275b0a",
+        "id": "9cc7000ca507f9ac",
         "type": "tabs",
         "children": [
           {
-            "id": "9ba19fcdfe391fe9",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Новая должность.canvas",
-                "viewState": {
-                  "x": 12604.304040036059,
-                  "y": -1874.5121928262158,
-                  "zoom": 3.3306690738754696e-16
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Новая должность"
-            }
-          },
-          {
-            "id": "9b76ca3a1041cd54",
+            "id": "574681078f813a05",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Перевод каретки.md",
+                "file": "Данные/DIKW.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Перевод каретки"
+              "title": "DIKW"
             }
           }
         ]
@@ -70,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:",
+                "query": "file:драйвер",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +61,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Search"
+              "title": "Поиск"
             }
           },
           {
@@ -95,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 645.5
+    "width": 484.5
   },
   "right": {
     "id": "1b7536aac76d84cb",
@@ -111,17 +94,17 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Новая должность.canvas",
-                "collapseAll": true,
+                "file": "Общие знания/MCP.md",
+                "collapseAll": false,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
-                "backlinkCollapsed": true,
+                "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Обратные ссылки для Новая должность"
+              "title": "Обратные ссылки для MCP"
             }
           },
           {
@@ -130,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Принятие решений/HBR. Методы принятия решений.canvas",
+                "file": "Общие знания/MCP.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from HBR. Методы принятия решений"
+              "title": "Исходящие ссылки из MCP"
             }
           },
           {
@@ -150,7 +133,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "Tags"
+              "title": "Теги"
             }
           },
           {
@@ -159,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Данные/Data Governance.md",
+                "file": "Данные/DIKW.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Data Governance"
+              "title": "Структура DIKW"
             }
           },
           {
@@ -178,7 +161,8 @@
               "title": "Advanced Tables"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -196,62 +180,63 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "9ba19fcdfe391fe9",
+  "active": "574681078f813a05",
   "lastOpenFiles": [
-    "Python/Аналитика данных.md",
-    "Перевод каретки.md",
-    "Новая должность.canvas",
-    "Без названия.md",
-    "Python/Курс.md",
-    "Системный и бизнес анализ/Виггерс/Разработка требований/Виггерс 14. Атрибуты качества ПО.md",
-    "Системный и бизнес анализ/Жемчужины разработки/Жемчужины. 6-10.md",
+    "Психология/Тревожный тип привязанности.md",
+    "Данные/DIKW.md",
     "Данные/Аналитическая культура/АК2. Качество данных.md",
+    "Python/Основа.md",
+    "Python/Курс.md",
+    "Python/Аналитика данных.md",
+    "Психология/Фасилитация.md",
+    "Психология/Dump/Pasted image 20260526084623.png",
+    "Психология/Dump/Pasted image 20260526084214.png",
+    "Психология/Dump",
+    "Принятие решений/Прогнозирование Канеман.canvas",
     "Принятие решений/HBR. Методы принятия решений.canvas",
-    "Данные/Big Data/Сводная по Big Data.canvas",
-    "Данные/Big Data/Dump/Pasted image 20260228125028.png",
-    "Данные/Big Data/Dump/Pasted image 20260228125026.png",
-    "Данные/Big Data/Dump/Pasted image 20260228124835.png",
-    "Данные/Big Data/Dump/Pasted image 20260228124424.png",
-    "Данные/Аналитическая культура/АК1. Что значит на основе данных.md",
-    "Продукт/Планирование проекта или продукта.md",
-    "Базы данных/Data Vault.md",
-    "Базы данных/Корпоративные хранилища/История и архитектура DWH.md",
-    "Базы данных/Untitled 1.md",
-    "Базы данных/T-SQL курс от Леши.md",
-    "Базы данных/SQL JOIN.md",
-    "Базы данных/SQL Процедуры.md",
-    "Базы данных/SCD - Slowly Changing dimensions.md",
+    "Новая должность.canvas",
+    "Психология/Коммуникация/Основы коммуникации.md",
+    "Психология/Коммуникация",
+    "2026-05-24.md",
+    "Принятие решений/Dump/Pasted image 20260519215452.png",
+    "Принятие решений/Dump/Pasted image 20260519215438.png",
+    "Принятие решений/HBR. Методы принятия решений.sync-conflict-20260519-081131-ACFE4YT.canvas",
+    "Принятие решений/~syncthing~HBR. Методы принятия решений.sync-conflict-20260519-081131-ACFE4YT.canvas.tmp",
+    "Без названия",
+    "Принятие решений/Dump/Pasted image 20260519073709.png",
+    "Принятие решений/Dump/Pasted image 20260519073553.png",
+    "Принятие решений/Dump/Pasted image 20260519073428.png",
+    "Принятие решений/Dump/Pasted image 20260519073346.png",
+    "Принятие решений/Dump/Pasted image 20260519073220.png",
+    "Принятие решений/Dump/Pasted image 20260519061315.png",
+    "Принятие решений/HBR. Методы принятия решений.sync-conflict-20260414-065055-ACFE4YT.canvas",
+    "Excel обучение.md",
+    "Дамабук/Бизнес-драйвер.md",
+    "Общие знания/MCP.md",
+    "Общие знания/RBAC vs ABAC.md",
+    "Общие знания/KPI обратная сторона.md",
+    "Проект/Виггерс. Управление проектом.md",
+    "Дамабук",
+    "Нотации/DFD/Контекстная диаграмма.md",
+    "Системный и бизнес анализ/Виггерс/Разработка требований/Виггерс 19. ВАЖНО!!!.md",
+    "Сеть/Маска сети.md",
     "Базы данных/Entity Diagram.md",
-    "Базы данных/Корпоративные хранилища/Общая архитектура DWH.md",
-    "Базы данных/Корпоративные хранилища/DWH и его виды (терминология).md",
-    "Базы данных/Корпоративные хранилища/OLAP, OLTP, кубы.md",
-    "Базы данных/Основы проектирования БД/Сущность-атрибут-значение.md",
-    "Базы данных/Основы проектирования БД/Основы БД 1. Цели проектирования БД.md",
-    "Данные/Big Data/Dump/Pasted image 20260227221022.png",
-    "Данные/Big Data/Dump/Pasted image 20260223110411.png",
-    "Данные/Big Data/Dump/Pasted image 20260223110229.png",
-    "Данные/Big Data/Dump/Pasted image 20260223110043.png",
-    "Данные/Big Data/Dump/Pasted image 20260223105833.png",
-    "Данные/Big Data/Dump/Pasted image 20260223105720.png",
-    "Данные/Анализ данных/SQL для анализа 1. Вводная.md",
-    "Данные/Анализ данных/SQL для анализа 2. Подготовка данных для анализа.md",
-    "Системный и бизнес анализ/Бизнес требования.md",
+    "Без названия.md",
+    "Данные/Аналитическая культура/АК1. Что значит на основе данных.md",
+    "ИИ/Сводная по ИИ.md",
+    "Перевод каретки.md",
+    "Без названия 1.md",
+    "Kafka/Kafka.canvas",
+    "Kafka/Dump",
+    "Kafka/Список ссылок на разбираться.md",
+    "Системный и бизнес анализ/Виггерс/Разработка требований/Виггерс 14. Атрибуты качества ПО.md",
+    "Данные/Big Data/Сводная по Big Data.canvas",
     "Данные/Big Data/Dump",
     "Данные/Big Data/Untitled.base",
-    "Принятие решений/Прогнозирование Канеман.canvas",
     "Данные/Big Data",
     "Big Data",
     "Принятие решений/Принятие решений.canvas",
-    "Принятие решений/~syncthing~Принятие решений.canvas.tmp",
-    "Принятие решений/Untitled.base",
-    "BPM CBOK/Dump",
-    "BPM CBOK",
-    "Принятие решений/Dump",
-    "Принятие решений",
     "Интеграция/Интеграция. Технологии.canvas",
-    "Untitled 1.canvas",
-    "Untitled.canvas",
-    "Пример холста.canvas",
-    "Без названия 1.canvas"
+    "Untitled 1.canvas"
   ]
 }
